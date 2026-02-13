@@ -64,7 +64,7 @@ A compassionate, offline-first Progressive Web App for mental health support, mo
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/buildsafespace.git
+git clone https://github.com/ChanMyaeLwin/buildsafespace.git
 cd buildsafespace
 ```
 
@@ -248,7 +248,7 @@ If you're in crisis, please reach out:
 ## 👨‍💻 Author
 
 **Chan Myae Lwin**
-- GitHub: [@chanmyaelwin](https://github.com/chanmyaelwin)
+- GitHub: [@ChanMyaeLwin](https://github.com/ChanMyaeLwin)
 - Website: [kyaomhar.com](https://kyaomhar.com)
 
 ## ⚠️ Disclaimer
