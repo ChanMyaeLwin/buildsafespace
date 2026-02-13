@@ -60,7 +60,7 @@ git commit -m "Initial commit: Safe Space Mental Health PWA"
 
 ### Step 3: Push to GitHub
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/buildsafespace.git
+git remote add origin https://github.com/ChanMyaeLwin/buildsafespace.git
 git branch -M main
 git push -u origin main
 ```

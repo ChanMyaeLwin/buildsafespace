@@ -144,7 +144,7 @@ Perfect for `safespace.kyaomhar.com`:
 4. Configure `.env` for production
 5. Run migrations via SSH or cPanel
 
-See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for detailed instructions.
+See [DEPLOY.md](DEPLOY.md) for detailed instructions.
 
 ### Option 2: VPS/Cloud
 - DigitalOcean, Linode, AWS, etc.
@@ -250,6 +250,8 @@ If you're in crisis, please reach out:
 **Chan Myae Lwin**
 - GitHub: [@ChanMyaeLwin](https://github.com/ChanMyaeLwin)
 - Website: [kyaomhar.com](https://kyaomhar.com)
+- Email: lwin.chanmyae4@gmail.com
+- Phone: +959798392286
 
 ## ⚠️ Disclaimer
 

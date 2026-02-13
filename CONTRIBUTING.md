@@ -90,7 +90,7 @@ Mockups, examples, or references.
 ### Setup Steps
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/buildsafespace.git
+git clone https://github.com/ChanMyaeLwin/buildsafespace.git
 cd buildsafespace
 
 # Backend setup
@@ -334,7 +334,7 @@ Contributors will be:
 ## ❓ Questions?
 
 - Open an issue with the `question` label
-- Email: (your email)
+- Email: lwin.chanmyae4@gmail.com
 - Join discussions in Issues tab
 
 ## 📄 License
